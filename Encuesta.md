@@ -58,6 +58,8 @@ Otro
 Más de 3
 
 ```
+
+```
 7. Si pierde una alarma, ¿qué sucede en su día?
 *
 Nada, mi dia sigue igual
