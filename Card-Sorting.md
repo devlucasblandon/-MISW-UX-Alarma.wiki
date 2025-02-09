@@ -30,12 +30,14 @@ Se utilizaron metodos abiertos y cerrados
 
 ![image](https://github.com/user-attachments/assets/3ae266df-dd0a-4886-a856-6f4d814c8d35)
 
-
+* Los usuarios hicieron preguntas sobre las categorias y dijeron estar conformes con las situaciones planteadas
 
 
 * Abierto 
 
 ![image](https://github.com/user-attachments/assets/60358248-dc24-4bbf-baa5-8594418576e2)
+
+Los usuarios plantearon la categoria "factores que mejoran el uso de la alarma"
 
 
 
