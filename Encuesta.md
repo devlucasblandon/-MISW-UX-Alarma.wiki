@@ -100,8 +100,7 @@ Otro:
 
 ## Resultados 
 
-```
+
 ![image](https://github.com/user-attachments/assets/8e16262f-ff3b-4d22-b372-879b904ec66d)
 
-	
-```		
+		
