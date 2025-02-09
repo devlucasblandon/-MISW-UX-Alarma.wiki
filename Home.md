@@ -7,7 +7,7 @@
 #
 
 ```
-En esta wiki encontrara el proyecto Alarma	
+En esta wiki encontrara el proyecto Alarma Para Profesionles con horario de oficina de lunes a viernes	
 ```
 ## Integrantes 
 
