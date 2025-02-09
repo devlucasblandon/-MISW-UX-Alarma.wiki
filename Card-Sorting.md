@@ -4,7 +4,7 @@
 
 ### Objetivo
 
-identificar y categorizar funcionalidades principales en la aplicación que puedan ser relevantes para los usuarios 
+Identificar y categorizar funcionalidades principales en la aplicación que puedan ser relevantes para los usuarios 
 
 
 ### Metodologia de investigación 
