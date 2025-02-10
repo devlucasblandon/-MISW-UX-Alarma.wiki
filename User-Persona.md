@@ -28,3 +28,9 @@ Mi nombre es Alejandro López y tengo 24 años. Soy un profesional que trabaja d
 
 
 ![image](https://github.com/user-attachments/assets/ca59050e-391d-4bc7-8991-5b65006c7c78)
+
+*Ver Documento*
+[USER PERSONA.pdf](https://github.com/user-attachments/files/18741150/USER.PERSONA.pdf)
+
+
+
